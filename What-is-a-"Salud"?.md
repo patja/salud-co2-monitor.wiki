@@ -2,7 +2,7 @@
 
 You have before you a carbon dioxide (CO2) air quality monitor.  Salud is a Spanish toast "to your health."  The Salud CO2 Monitor is a gift to help you understand and improve the air quality in your environment.  It can also help identify situations where fresh air should be introduced to reduce the spread of airborne illnesses.
 
-It measures the CO2 parts per million (ppm) in the air you are breathing.  CO2 is a greenhouse gas, and is a large component of what humans exhale with every breath.  With every breath you take, you exhale about 100 times more CO2 than you inhale.  The level of CO2 in fresh air is growing over time and is one of the measures of the climate crisis.  In Seattle, you can get measurements from the Space Needle thanks to NOAA.
+It measures the CO2 parts per million (ppm) in the air you are breathing.  CO2 is a greenhouse gas, and is a large component of what humans exhale with every breath.  With every breath you take, you exhale about 100 times more CO2 than you inhale.  The level of CO2 in fresh air is growing over time and is one of the measures of the climate crisis.  In Seattle, you can get [measurements from the Space Needle](https://www.pmel.noaa.gov/co2/story/Space+Needle) thanks to NOAA.  
 
 Fresh air is about 415 - 430 ppm.  Good quality indoor air is below 1000 ppm.
 
@@ -12,7 +12,14 @@ At above 2,000 ppm you may suffer some advserse effects.  5,000 ppm is the extre
 
 How do you correct an environment with too much CO2?  There are only three practical methods available:  fewer people, bigger room, or introduce fresh air.
 
-Why should you care?  Don't take my word for it.  Learn more here from the NYTimes and UK Health and Safety Executive.
+Why should you care?  Don't take my word for it.  Learn more:
+
+New York Times:  [The Hot New Back-to-School Accessory? An Air Quality Monitor.](https://www.nytimes.com/2021/10/10/health/coronavirus-ventilation-carbon-dioxide.html)
+
+UK Health and Safety Executive:  [Identifying poorly ventilated areas by using CO2 monitors](https://www.hse.gov.uk/coronavirus/equipment-and-machinery/air-conditioning-and-ventilation/identifying-poorly-ventilated-areas.htm)
+
+GOV UK:  [All schools to receive carbon dioxide monitors ](https://www.gov.uk/government/news/all-schools-to-receive-carbon-dioxide-monitors)
+
 
 ## About the Salud CO2 Monitor
 
